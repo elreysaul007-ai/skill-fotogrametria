@@ -34,3 +34,6 @@ Desde la carpeta de la skill:
 
 ## Tu membrete
 En `proyecto.json`, bloque `informe`, llena `empresa`: `nombre`, `contacto` y `logo` (ruta de la imagen). Las rutas son relativas; ver `references/proyecto_json.md`.
+
+## Licencia
+MIT. Ver `LICENSE`.
