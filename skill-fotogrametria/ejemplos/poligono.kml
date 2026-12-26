@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2"><Document><name>Ejemplo ficticio</name><Placemark><name>Poligono de ejemplo</name><Polygon><tessellate>1</tessellate><outerBoundaryIs><LinearRing><coordinates>-69.00000000,-18.08870894,0 -68.99243925,-18.08870879,0 -68.99243952,-18.08238180,0 -69.00000000,-18.08238195,0 -69.00000000,-18.08870894,0</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark></Document></kml>

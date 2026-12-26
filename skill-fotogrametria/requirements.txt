@@ -1,0 +1,9 @@
+numpy
+Pillow
+python-docx
+rasterio
+pyshp
+scipy
+pyproj
+shapely
+pywin32

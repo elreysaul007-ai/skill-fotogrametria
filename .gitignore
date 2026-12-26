@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+proyecto.json
+!skill-fotogrametria/ejemplos/proyecto.json
+ENTREGA_PROY/
+_trabajo_entrega_*/
+salida/

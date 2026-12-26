@@ -1,0 +1,18 @@
+{
+  "nombre": "Nombre del Proyecto",
+  "epsg": 32719,
+  "origen": "proceso",
+  "salida": "ENTREGA_PROY",
+  "intervalos": [1, 0.5],
+  "fotos": "fotos_vuelo",
+  "fotos_campo": "fotos_campo",
+  "puntos_control": "gcp.txt",
+  "informe": {
+    "empresa": {"nombre": "", "contacto": "", "logo": ""},
+    "departamento": "", "municipio": "", "programa": "Pix4Dmapper",
+    "app_vuelo": "", "traslape_lateral": null, "traslape_frontal": null,
+    "personal": {"Responsable Proyecto": "", "Piloto DRON": ""},
+    "vuelos": [], "tipo_altura": "", "gnss_marca": "", "gnss_modelo": "",
+    "bms": []
+  }
+}
